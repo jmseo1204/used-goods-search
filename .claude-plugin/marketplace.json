@@ -1,0 +1,16 @@
+{
+  "name": "jmseo-shopping",
+  "owner": {
+    "name": "jmseo1204"
+  },
+  "plugins": [
+    {
+      "name": "used-goods-search",
+      "source": "./claude",
+      "description": "번개장터, 당근, 중고나라, 후루츠패밀리에서 중고 매물을 찾아 실측, 후기, 새 상품 가격과 견줘 추천합니다."
+    }
+  ],
+  "metadata": {
+    "description": "중고 거래를 위한 Claude 플러그인"
+  }
+}
